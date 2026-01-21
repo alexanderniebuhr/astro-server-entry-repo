@@ -1,4 +1,4 @@
 - run `pnpm install`
 - run `pnpm run build`
 - check `astro.config.mjs` for `serverEntry` setting
-- check that `dist/server/custom.js` doesn't exist, but `dist/server/index.mjs` does
+- check that `dist/_worker.js/index.js` is used, because it is set in (node_modules/@astrojs/cloudflare/dist/index.js)

@@ -9,8 +9,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "13.0.0-beta.0",
-    "astro": "^6.0.0-beta.1"
+    "@astrojs/cloudflare": "12.6.12",
+    "astro": "5.16.11"
   },
   "devDependencies": {
     "wrangler": "4.59.3"
